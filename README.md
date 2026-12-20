@@ -20,6 +20,14 @@ Atualmente, direciono meus estudos para inteligência artificial aplicada a banc
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge)
 ---
 
+### 🏅 Certificações e idiomas
+
+![Cambridge English](https://img.shields.io/badge/Cambridge_English-B1_Certified-A6192E?style=for-the-badge)
+
+- English — Intermediate (CEFR B1)
+
+---
+
 ### 📚 Atualmente estudando
 
 - Microsoft DP-800 — SQL AI Developer
